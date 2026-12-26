@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AcrossOne | Toko Sepatu dan Jasa Cuci Sepatu</title>
+<meta name="description" content="Sepatu pilihan dan perawatan sepatu profesional. Pesan lewat WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{ink:'#111827',base:'#F9FAFB',sport:'#F97316',blue:'#2563EB'},fontFamily:{sans:['Barlow','sans-serif'],display:['"Barlow Condensed"','Impact','sans-serif']}}}}
+</script>
+<style type="text/tailwindcss">
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 font-bold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue}
+.btn-o{@apply btn bg-sport text-ink hover:bg-orange-400}
+.btn-l{@apply btn border-2 border-ink hover:bg-ink hover:text-white}
+.h2{@apply font-display italic text-4xl md:text-5xl mb-2}
+.wrap{@apply max-w-6xl mx-auto px-5 py-16}
+.card{@apply rounded-xl bg-white border border-gray-200}
+</style>
+</head>
+<body class="bg-base text-ink font-sans">
+
+<header class="sticky top-0 z-20 bg-base/95 backdrop-blur border-b border-gray-200">
+  <nav class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#" class="font-display italic text-3xl">AcrossOne</a>
+    <div class="hidden md:flex gap-8 font-medium">
+      <a href="#katalog" class="hover:text-blue">Katalog</a><a href="#layanan" class="hover:text-blue">Layanan Cuci</a><a href="#harga" class="hover:text-blue">Harga</a><a href="#faq" class="hover:text-blue">FAQ</a>
+    </div>
+    <a class="btn-o !py-2 !px-4" data-wa="Halo AcrossOne, saya mau booking." href="https://wa.me/628XXXXXXXXXX">Booking WA</a>
+  </nav>
+  <div class="md:hidden flex justify-between px-5 pb-3 text-sm font-medium">
+    <a href="#katalog">Katalog</a><a href="#layanan">Layanan Cuci</a><a href="#harga">Harga</a><a href="#faq">FAQ</a>
+  </div>
+</header>
+
+<main>
+<section class="wrap grid md:grid-cols-2 gap-10 items-center">
+  <div>
+    <h1 class="font-display italic text-6xl lg:text-8xl leading-[.9]">Step Clean,<br>Walk Bold.</h1>
+    <p class="mt-6 text-lg text-gray-600 max-w-md">Temukan sepatu pilihan untuk harian dan lari, lalu percayakan perawatannya kepada kami agar selalu tampak seperti baru.</p>
+    <div class="mt-8 flex flex-col sm:flex-row gap-3">
+      <a href="#katalog" class="btn-l">Lihat Katalog</a>
+      <a class="btn-o" data-wa="Halo AcrossOne, saya mau booking cuci sepatu." href="https://wa.me/628XXXXXXXXXX"><i data-lucide="sparkles"></i>Booking Cuci Sepatu</a>
+    </div>
+  </div>
+  <!-- Ganti blok ini dengan foto: <img src="hero.jpg" alt="Sepatu AcrossOne" class="rounded-2xl w-full"> -->
+  <div class="relative rounded-2xl bg-blue aspect-[4/3] grid place-items-center overflow-hidden">
+    <svg class="w-4/5 text-white -rotate-12" role="img" aria-label="Ilustrasi sepatu"><use href="#shoe"/></svg>
+  </div>
+</section>
+
+<section id="katalog" class="wrap scroll-mt-20">
+  <h2 class="h2">Katalog Sepatu</h2>
+  <p class="text-gray-600 mb-8">Tanyakan ukuran dan stok lewat WhatsApp.</p>
+  <div id="produk" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+</section>
+
+<section id="layanan" class="wrap scroll-mt-20">
+  <h2 class="h2">Layanan Perawatan Sepatu</h2>
+  <p class="text-gray-600 mb-8">Estimasi dihitung sejak sepatu kami terima.</p>
+  <div id="jasa" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+</section>
+
+<section id="harga" class="wrap scroll-mt-20">
+  <h2 class="h2 mb-8">Paket Promo</h2>
+  <div class="grid md:grid-cols-2 gap-5 max-w-4xl">
+    <div class="card p-7 flex flex-col">
+      <h3 class="text-xl font-bold">Paket Reguler</h3>
+      <p class="font-display italic text-5xl my-3">Rp35.000</p>
+      <p class="text-gray-600 mb-6 grow">1x Deep Clean untuk satu pasang: upper, midsole, outsole, insole, dan tali.</p>
+      <a class="btn-l" data-wa="Halo AcrossOne, saya mau Paket Reguler Deep Clean Rp35.000." href="https://wa.me/628XXXXXXXXXX">Pilih Reguler</a>
+    </div>
+    <div class="rounded-xl bg-ink text-white p-7 flex flex-col">
+      <h3 class="text-xl font-bold text-sport">Paket Bundle</h3>
+      <p class="font-display italic text-4xl sm:text-5xl my-3">Gratis 1x Deep Clean</p>
+      <p class="text-gray-300 mb-3">Berlaku untuk setiap pembelian sepatu di AcrossOne.</p>
+      <p class="text-gray-300 mb-6 grow">Atau Promo 3 Pasang: Deep Clean hanya <b class="text-white">Rp90.000</b> (hemat Rp15.000).</p>
+      <div class="flex flex-col sm:flex-row gap-3">
+        <a class="btn-o" data-wa="Halo AcrossOne, saya mau Bundle beli sepatu + gratis 1x Deep Clean." href="https://wa.me/628XXXXXXXXXX">Beli + Gratis Cuci</a>
+        <a class="btn border-2 border-white" data-wa="Halo AcrossOne, saya mau Promo 3 Pasang Deep Clean Rp90.000." href="https://wa.me/628XXXXXXXXXX">Promo 3 Pasang</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-blue text-white">
+  <div class="wrap grid md:grid-cols-3 gap-8">
+    <div><i data-lucide="shield-check" class="w-10 h-10 mb-3"></i><h3 class="text-xl font-bold">Bahan aman</h3><p class="text-blue-100">Pembersih khusus yang disesuaikan dan aman untuk semua material.</p></div>
+    <div><i data-lucide="clock" class="w-10 h-10 mb-3"></i><h3 class="text-xl font-bold">Tepat waktu</h3><p class="text-blue-100">Jadwal selesai diinformasikan di awal dan kami kerjakan sesuai jadwal.</p></div>
+    <div><i data-lucide="truck" class="w-10 h-10 mb-3"></i><h3 class="text-xl font-bold">Antar-jemput</h3><p class="text-blue-100">Sepatu dijemput dan diantar kembali di area layanan kami.</p></div>
+  </div>
+</section>
+
+<section id="faq" class="wrap !max-w-3xl scroll-mt-20">
+  <h2 class="h2 mb-6">Pertanyaan Umum</h2>
+  <div id="tanya" class="space-y-3"></div>
+</section>
+</main>
+
+<footer class="bg-ink text-gray-300">
+  <div class="wrap grid sm:grid-cols-3 gap-8">
+    <div><p class="font-display italic text-3xl text-white">AcrossOne</p><p>Toko sepatu dan perawatan sepatu.</p></div>
+    <div><h3 class="font-bold text-white">Jam operasional</h3><p>Senin–Sabtu 09.00–20.00<br>Minggu 10.00–17.00</p><h3 class="font-bold text-white mt-4">Alamat dan area layanan</h3><p>[Isi alamat toko]<br>[Isi area antar-jemput]</p></div>
+    <div class="flex flex-col gap-3 items-start">
+      <a class="flex gap-2 hover:text-sport" data-wa="Halo AcrossOne, saya mau bertanya." href="https://wa.me/628XXXXXXXXXX"><i data-lucide="message-circle"></i>WhatsApp</a>
+      <a class="flex gap-2 hover:text-sport" href="https://instagram.com/acrossone" target="_blank" rel="noopener"><i data-lucide="instagram"></i>Instagram</a>
+    </div>
+  </div>
+</footer>
+
+<svg class="hidden"><symbol id="shoe" viewBox="0 0 120 60"><path fill="currentColor" d="M8 14q14 10 24 1l12-7 22 20q14 9 36 11 12 3 11 11H8q-6-18 0-36z"/><path fill="#F97316" d="M7 52h106q-2 7-10 7H14q-6 0-7-7z"/><path stroke="#111827" stroke-width="2.5" d="m49 22 8-6m0 13 8-6m0 13 7-6"/></symbol></svg>
+
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script>
+const NOMOR = '628XXXXXXXXXX'; // GANTI dengan nomor WhatsApp Anda
+const wa = t => `https://wa.me/${NOMOR}?text=${encodeURIComponent(t)}`;
+
+// [nama, kategori, harga, warna latar]
+const produk = [
+  ['Urban Classic','Kasual','Rp329.000','bg-orange-100'],
+  ['Stride Runner','Running','Rp449.000','bg-blue-100'],
+  ['Daily Canvas','Kasual','Rp259.000','bg-gray-200'],
+  ['Tempo Flex','Running','Rp499.000','bg-emerald-100']
+];
+document.getElementById('produk').innerHTML = produk.map(([n,k,h,c]) => `
+  <article class="card overflow-hidden flex flex-col">
+    <div class="${c} aspect-square grid place-items-center"><svg class="w-4/5 h-2/5" role="img" aria-label="Foto ${n}"><use href="#shoe"/></svg></div>
+    <div class="p-4">
+      <p class="text-sm text-blue font-medium">${k}</p>
+      <h3 class="text-lg font-bold">${n}</h3>
+      <p class="mb-4">${h}</p>
+      <a class="btn-o w-full" data-wa="Halo AcrossOne, saya mau pesan ${n} (${k}) harga ${h}. Ukuran saya: " href="#">Pesan via WA</a>
+    </div>
+  </article>`).join('');
+
+// [nama, ikon, deskripsi, waktu, harga]
+const jasa = [
+  ['Fast Clean','zap','Bersih cepat bagian luar.','1 hari','Rp20.000'],
+  ['Deep Clean','droplets','Cuci menyeluruh luar dan dalam.','2–3 hari','Rp35.000'],
+  ['Unyellowing','sun','Mengurangi warna kuning pada sol.','3–5 hari','Rp50.000'],
+  ['Repaint & Repair','paintbrush','Cat ulang dan perbaikan ringan.','5–7 hari','Rp85.000']
+];
+document.getElementById('jasa').innerHTML = jasa.map(([n,i,d,w,h]) => `
+  <article class="card p-5 flex flex-col">
+    <i data-lucide="${i}" class="w-9 h-9 text-sport mb-4"></i>
+    <h3 class="text-xl font-bold">${n}</h3>
+    <p class="text-gray-600 grow">${d}</p>
+    <p class="mt-4 text-sm">Estimasi ${w}</p>
+    <p class="mb-4">Mulai <b class="text-xl">${h}</b></p>
+    <a class="btn-l" data-wa="Halo AcrossOne, saya mau booking ${n} (mulai ${h})." href="#">Booking</a>
+  </article>`).join('');
+
+const faq = [
+  ['Apakah aman untuk bahan suede dan kulit?','Aman. Cairan dan sikat kami sesuaikan dengan jenis material sepatu.'],
+  ['Apakah noda dan warna kuning pasti hilang?','Tergantung usia noda dan kondisi material. Kami cek dulu dan jelaskan perkiraan hasilnya.'],
+  ['Bagaimana cara antar-jemput?','Kirim alamat lewat WhatsApp. Kami konfirmasi jangkauan, jadwal, dan ongkosnya.'],
+  ['Bagaimana cara pembayaran?','Bisa tunai, transfer bank, atau QRIS.']
+];
+document.getElementById('tanya').innerHTML = faq.map(([q,a],i) => `
+  <div class="card">
+    <button class="w-full flex justify-between items-center gap-4 text-left p-4 font-bold" aria-expanded="false" aria-controls="j${i}"><span>${q}</span><span class="text-2xl text-sport">+</span></button>
+    <p id="j${i}" class="hidden px-4 pb-4 text-gray-600">${a}</p>
+  </div>`).join('');
+
+document.querySelectorAll('#tanya button').forEach(b => b.onclick = () => {
+  const buka = b.getAttribute('aria-expanded') !== 'true';
+  b.setAttribute('aria-expanded', buka);
+  b.nextElementSibling.classList.toggle('hidden', !buka);
+  b.lastElementChild.textContent = buka ? '−' : '+';
+});
+
+document.querySelectorAll('[data-wa]').forEach(a => {
+  a.href = wa(a.dataset.wa); a.target = '_blank'; a.rel = 'noopener';
+});
+lucide.createIcons();
+</script>
+</body>
+</html>
